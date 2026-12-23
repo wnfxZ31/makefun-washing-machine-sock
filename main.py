@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """The washing machine confesses, in one line.
 
+Revision pass: the gate below re-checks the 160-character cap and the
+no-wrapping-quotes rule before anything is written, so a future edit to
+the line cannot silently break the bounty's one-line contract.
+
 The twist is payroll, not magic: the machine did not lose the sock,
 it kept the grey gym sock on the spin cycle as overtime pay for
 being overloaded every Sunday under the fiction of "one more shirt".
